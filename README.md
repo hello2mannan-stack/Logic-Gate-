@@ -439,32 +439,33 @@ tr:nth-child(even) {
 
 <h3>TRUTH TABLE</h3>
 
-<table>
 
-<tr>
+<table style="background-color: white; color: black; border-collapse: collapse; width: 100%;">
+
+<tr style="background-color: #dddddd; color: black;">
 <th>Gate</th>
 <th>A</th>
 <th>B</th>
 <th>Output</th>
 </tr>
 
-<tr style:"color:black;"><td>AND</td><td>0</td><td>0</td><td>0</td></tr>
-<tr style:"color:black;"><td>AND</td><td>0</td><td>1</td><td>0</td></tr>
-<tr style:"color:black;"><td>AND</td><td>1</td><td>0</td><td>0</td></tr>
-<tr style:"color:black;"><td>AND</td><td>1</td><td>1</td><td>1</td></tr>
+<tr style="color: black;"><td>AND</td><td>0</td><td>0</td><td>0</td></tr>
+<tr style="color: black;"><td>AND</td><td>0</td><td>1</td><td>0</td></tr>
+<tr style="color: black;"><td>AND</td><td>1</td><td>0</td><td>0</td></tr>
+<tr style="color: black;"><td>AND</td><td>1</td><td>1</td><td>1</td></tr>
 
-<tr style:"color:black;"><td>OR</td><td>0</td><td>0</td><td>0</td></tr>
-<tr style:"color:black;"><td>OR</td><td>0</td><td>1</td><td>1</td></tr>
-<tr style:"color:black;"><td>OR</td><td>1</td><td>0</td><td>1</td></tr>
-<tr style:"color:black;"><td>OR</td><td>1</td><td>1</td><td>1</td></tr>
+<tr style="color: black;"><td>OR</td><td>0</td><td>0</td><td>0</td></tr>
+<tr style="color: black;"><td>OR</td><td>0</td><td>1</td><td>1</td></tr>
+<tr style="color: black;"><td>OR</td><td>1</td><td>0</td><td>1</td></tr>
+<tr style="color: black;"><td>OR</td><td>1</td><td>1</td><td>1</td></tr>
 
-<tr style:"color:black;"><td>NOT</td><td>0</td><td>—</td><td>1</td></tr>
-<tr style:"color:black;"><td>NOT</td><td>1</td><td>—</td><td>0</td></tr>
+<tr style="color: black;"><td>NOT</td><td>0</td><td>—</td><td>1</td></tr>
+<tr style="color: black;"><td>NOT</td><td>1</td><td>—</td><td>0</td></tr>
 
-<tr style:"color:black;"><td>XOR</td><td>0</td><td>0</td><td>0</td></tr>
-<tr style:"color:black;"><td>XOR</td><td>0</td><td>1</td><td>1</td></tr>
-<tr style:"color:black;"><td>XOR</td><td>1</td><td>0</td><td>1</td></tr>
-<tr style:"color:black;"><td>XOR</td><td>1</td><td>1</td><td>0</td></tr>
+<tr style="color: black;"><td>XOR</td><td>0</td><td>0</td><td>0</td></tr>
+<tr style="color: black;"><td>XOR</td><td>0</td><td>1</td><td>1</td></tr>
+<tr style="color: black;"><td>XOR</td><td>1</td><td>0</td><td>1</td></tr>
+<tr style="color: black;"><td>XOR</td><td>1</td><td>1</td><td>0</td></tr>
 
 </table>
 
