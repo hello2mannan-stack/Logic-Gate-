@@ -448,23 +448,23 @@ tr:nth-child(even) {
 <th>Output</th>
 </tr>
 
-<tr><td>AND</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td>AND</td><td>0</td><td>1</td><td>0</td></tr>
-<tr><td>AND</td><td>1</td><td>0</td><td>0</td></tr>
-<tr><td>AND</td><td>1</td><td>1</td><td>1</td></tr>
+<tr style:"color:black;"><td>AND</td><td>0</td><td>0</td><td>0</td></tr>
+<tr style:"color:black;"><td>AND</td><td>0</td><td>1</td><td>0</td></tr>
+<tr style:"color:black;"><td>AND</td><td>1</td><td>0</td><td>0</td></tr>
+<tr style:"color:black;"><td>AND</td><td>1</td><td>1</td><td>1</td></tr>
 
-<tr><td>OR</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td>OR</td><td>0</td><td>1</td><td>1</td></tr>
-<tr><td>OR</td><td>1</td><td>0</td><td>1</td></tr>
-<tr><td>OR</td><td>1</td><td>1</td><td>1</td></tr>
+<tr style:"color:black;"><td>OR</td><td>0</td><td>0</td><td>0</td></tr>
+<tr style:"color:black;"><td>OR</td><td>0</td><td>1</td><td>1</td></tr>
+<tr style:"color:black;"><td>OR</td><td>1</td><td>0</td><td>1</td></tr>
+<tr style:"color:black;"><td>OR</td><td>1</td><td>1</td><td>1</td></tr>
 
-<tr><td>NOT</td><td>0</td><td>—</td><td>1</td></tr>
-<tr><td>NOT</td><td>1</td><td>—</td><td>0</td></tr>
+<tr style:"color:black;"><td>NOT</td><td>0</td><td>—</td><td>1</td></tr>
+<tr style:"color:black;"><td>NOT</td><td>1</td><td>—</td><td>0</td></tr>
 
-<tr><td>XOR</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td>XOR</td><td>0</td><td>1</td><td>1</td></tr>
-<tr><td>XOR</td><td>1</td><td>0</td><td>1</td></tr>
-<tr><td>XOR</td><td>1</td><td>1</td><td>0</td></tr>
+<tr style:"color:black;"><td>XOR</td><td>0</td><td>0</td><td>0</td></tr>
+<tr style:"color:black;"><td>XOR</td><td>0</td><td>1</td><td>1</td></tr>
+<tr style:"color:black;"><td>XOR</td><td>1</td><td>0</td><td>1</td></tr>
+<tr style:"color:black;"><td>XOR</td><td>1</td><td>1</td><td>0</td></tr>
 
 </table>
 
